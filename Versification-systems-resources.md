@@ -1,0 +1,9 @@
+There are unfortunately many different versification systems of the Bible. Some of them vary widely from the norm (NAB), others differ only by splitting a single verse into two (ESV vs NIV/KJV). More unfortunate still, there is no definitive source of these different systems available on the web.
+
+For this project I have created a new data file and format to record these versification systems: [transformations.data](https://github.com/curiousdannii/reversify/blob/master/src/transformations.data). As well as being the source from which this project is built, I also hope that it will prove to be a useful human-readable resource for others. As with the rest of the project, it is MIT licensed. This data file borrows the convention of [bible-passage-reference-parser](https://www.npmjs.com/package/bible-passage-reference-parser) of using the ESV as the 'default' translation and versification system from which the others are derived. (For the Apocrypha, the NRSV serves as the default.)
+
+Other resources for versification systems include:
+
+ - [BibleOrgSys](https://github.com/openscriptures/BibleOrgSys/tree/master/DataFiles/VersificationSystems)
+ - [CCEL](http://www.ccel.org/refsys/refsys.html)
+ - [JSword](https://github.com/crosswire/jsword/tree/master/src/main/resources/org/crosswire/jsword/versification) (sourced, I think, from [STEP](https://www.stepbible.org/))
