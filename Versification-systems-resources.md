@@ -6,6 +6,7 @@ Other resources for versification systems include:
 
  - [BibleOrgSys](https://github.com/openscriptures/BibleOrgSys/tree/master/DataFiles/VersificationSystems)
  - [CCEL](http://www.ccel.org/refsys/refsys.html)
+ - [Sword](http://www.crosswire.org/svn/sword-tools/trunk/versification/basicv11ns/)
  - [JSword](https://github.com/crosswire/jsword/tree/master/src/main/resources/org/crosswire/jsword/versification) (sourced, I think, from [STEP](https://www.stepbible.org/))
 
 Please feel free to edit this page to add links to other resources. And if you find mistakes in this project's transformations.data, please [report them](https://github.com/curiousdannii/reversify/issues).
