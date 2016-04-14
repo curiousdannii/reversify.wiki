@@ -4,6 +4,7 @@ For this project I have created a new data file and format to record these versi
 
 Other resources for versification systems include:
 
+ - [@openbibleinfo](https://github.com/openbibleinfo)'s [spreadsheet of transformations](https://docs.google.com/spreadsheets/d/1z-BPF6Oh68crHp-S_keTiB2_UiY-H-Uotd4E_iPhFAg/edit?usp=sharing)
  - [BibleOrgSys](https://github.com/openscriptures/BibleOrgSys/tree/master/DataFiles/VersificationSystems)
  - [CCEL](http://www.ccel.org/refsys/refsys.html)
  - [Sword](http://www.crosswire.org/svn/sword-tools/trunk/versification/basicv11ns/)
