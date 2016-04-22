@@ -4,8 +4,9 @@ For this project I have created a new data file and format to record these versi
 
 Other resources for versification systems include:
 
- - [@openbibleinfo](https://github.com/openbibleinfo)'s [spreadsheet of transformations](https://docs.google.com/spreadsheets/d/1z-BPF6Oh68crHp-S_keTiB2_UiY-H-Uotd4E_iPhFAg/edit?usp=sharing)
  - [@openbibleinfo](https://github.com/openbibleinfo)'s [raw translation data](https://gist.github.com/openbibleinfo/6dd946330aa6f86a1897e3f6fd10be52)
+   - [his partial spreadsheet of transformations](https://docs.google.com/spreadsheets/d/1z-BPF6Oh68crHp-S_keTiB2_UiY-H-Uotd4E_iPhFAg/edit?usp=sharing)
+   - [my JSONification of the full raw data](https://gist.githubusercontent.com/curiousdannii/cac5d7d91b8a305b9dd63bab3aef65f6/raw/1345346540a265f2dc059194379eab3c3668e56a/book-chapter-lengths.json)
  - [BibleOrgSys](https://github.com/openscriptures/BibleOrgSys/tree/master/DataFiles/VersificationSystems)
  - [CCEL](http://www.ccel.org/refsys/refsys.html)
  - [Sword](http://www.crosswire.org/svn/sword-tools/trunk/versification/basicv11ns/)
