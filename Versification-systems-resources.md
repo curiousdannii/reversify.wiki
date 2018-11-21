@@ -4,6 +4,7 @@ For this project I have created a new data file and format to record these versi
 
 Other resources for versification systems include:
 
+ - [Tyndale STEPBible](https://github.com/tyndale/STEPBible-Data/blob/master/TVTMS%20-%20Tyndale%20Versification%20Traditions%20with%20Methodology%20for%20Standardisation%20for%20Eng%2BHeb%2BLat%2BGrk%2BOthers%20-%20TyndaleHouse.com%20STEPBible.org%20CC%20BY-NC.txt) (mostly source language texts, but explains the reason for each difference)
  - [@openbibleinfo](https://github.com/openbibleinfo)'s [raw translation data](https://gist.github.com/openbibleinfo/6dd946330aa6f86a1897e3f6fd10be52)
    - [his partial spreadsheet of transformations](https://docs.google.com/spreadsheets/d/1z-BPF6Oh68crHp-S_keTiB2_UiY-H-Uotd4E_iPhFAg/edit?usp=sharing)
    - [my JSONification of the full raw data](https://gist.githubusercontent.com/curiousdannii/cac5d7d91b8a305b9dd63bab3aef65f6/raw/1345346540a265f2dc059194379eab3c3668e56a/book-chapter-lengths.json)
